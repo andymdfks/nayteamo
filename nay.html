@@ -1,0 +1,70 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pregunta especial</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            text-align: center;
+        }
+        h1 {
+            color: #d63384;
+            margin-bottom: 20px;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .yes {
+            background-color: #ff69b4;
+            color: white;
+        }
+        .no {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="question">¿me amas Nay? :'</h1>
+        <div id="buttons">
+            <button class="yes" onclick="sayYes()">Sí</button>
+            <button class="no" onclick="sayNo()">No</button>
+        </div>
+    </div>
+
+    <script>
+        let step = 1;
+
+        function sayYes() {
+            if (step === 1) {
+                document.getElementById("question").innerText = "¿segura chiquita de mi vida? 🤎";
+                step = 2;
+            } else if (step === 2) {
+                document.getElementById("question").innerText = "ohh mi chiquithaa te amo demasiadoo amor de mi vidaa🤎 ";
+                document.getElementById("buttons").innerHTML = "";
+            }
+        }
+
+        function sayNo() {
+            document.getElementById("question").innerText = "💔 osea que no me amas:(((";
+            document.getElementById("buttons").innerHTML = "";
+        }
+    </script>
+</body>
+</html>
